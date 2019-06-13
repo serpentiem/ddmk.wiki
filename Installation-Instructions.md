@@ -1,4 +1,4 @@
-## Create a backup of your savegames
+## Create backups of your savegames
 This step is optional, but I strongly advise you to do it. It's generally a good idea to create backups of important files.
 
 * Navigate to your Devil May Cry HD Collection savegame directory.

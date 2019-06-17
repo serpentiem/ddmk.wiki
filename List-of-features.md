@@ -59,3 +59,7 @@ Self-explanatory.
 **Weapon Switch Timeout**
 
 Self-explanatory.
+
+### Mobility
+
+Control the number of times a mobility related move can be used. Different values can be set for human and devil form.

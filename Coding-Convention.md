@@ -34,5 +34,15 @@ System
 Game
 
 Cosmetics
+
+Other
+
+Variable typedefs
+
+Variables
+
+Function typedefs
+
+Functions
 ~~~
 * List `#includes` alphanumerically. If there's a valid reason to do otherwise add a short comment explaining why this is necessary.

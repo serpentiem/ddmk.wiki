@@ -7,7 +7,7 @@ If you are the only one using Steam on your computer then "C:\Program Files (x86
 
 Copy the following files to a secure and easily accessible location.
 
-Copy `dmc1.sav`, `dmc2.sav` and `dmc3.sav` to secure and easily accessible location.
+Copy `dmc1.sav`, `dmc2.sav` and `dmc3.sav` to a secure and easily accessible location.
 ## Devil May Cry 4
 Go to the savegame directory.
 

@@ -5,7 +5,6 @@ Download and extract the [latest release](https://github.com/serpentiem/ddmk/rel
 Copy `dinput8.dll`, `Eva.dll`, `Lucia.dll` and `Mary.dll` from `HD Collection` to the game's root directory.
 
 Usually this is `C:\Program Files (x86)\Steam\steamapps\common\Devil May Cry HD Collection`.
-
 ## Devil May Cry 4
 Copy `dinput8.dll` and `Kyrie.dll` from `4` to the game's root directory.
 

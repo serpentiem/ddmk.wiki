@@ -1,5 +1,7 @@
 ## Devil May Cry HD Collection
-Go to the savegame directory. Usually this is "C:\Program Files (x86)\Steam\userdata\__YOUR_STEAM_ID__\631510\remote".
+Go to the savegame directory.
+
+Usually this is "C:\Program Files (x86)\Steam\userdata\__YOUR_STEAM_ID__\631510\remote".
 
 If you are the only one using Steam on your computer then "C:\Program Files (x86)\Steam\userdata" will only contain one directory and it belongs to your account. If it contains multiple directories, you need to find out your SteamID. I won't guide you through it, but [this](https://support.steampowered.com/kb_article.php?ref=1558-QYAX-1965#answer) might help.
 

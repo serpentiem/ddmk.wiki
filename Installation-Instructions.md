@@ -9,5 +9,11 @@ Usually this is `C:\Program Files (x86)\Steam\steamapps\common\Devil May Cry HD 
 Copy `dinput8.dll` and `Kyrie.dll` from `4` to the game's root directory.
 
 Usually this is `C:\Program Files (x86)\Steam\steamapps\common\Special Edition`.
+
+Download and extract the following files to the game's root directory.
+* [xdelta3](https://www.romhacking.net/download/utilities/928/)
+* [downgrade](https://github.com/serpentiem/ddmk/releases/download/2.5/downgrade.zip)
+
+Run `downgrade.bat`.
 ## All
 Once the game is running you can press CTRL+D to open the menu.

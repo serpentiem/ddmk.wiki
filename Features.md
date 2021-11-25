@@ -246,6 +246,12 @@ Required for PVP.
 
 
 
+## Cosmetics
+
+![dmc3_cosmetics](https://user-images.githubusercontent.com/38213025/143497995-25b4862d-868d-4b9d-bdd5-48336369ed97.png)
+
+
+
 ## Damage
 
 You can set multipliers for received damage for both player and enemy actors.
@@ -351,6 +357,7 @@ You can also enter a custom filename and play that.
 ![dmc3_mobility](https://user-images.githubusercontent.com/38213025/143474410-62331591-d95a-43ae-94b4-727943aaf711.png)
 
 Left : Human
+
 Right: Devil
 
 
@@ -466,6 +473,8 @@ Press Lock-On + Left + Melee Attack.
 **Chrono Swords**
 
 Summoned Swords stay in the air while Quicksilver is active.
+
+https://user-images.githubusercontent.com/38213025/143497378-bc5bc788-571e-47c7-b90a-642f06bf8f68.mp4
 
 **Dergil**
 

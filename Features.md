@@ -239,7 +239,7 @@ By default the lock-on system only works for 1 player actor. Well 2, if you coun
 
 It works perfectly fine except for Artemis' Multi-Lock on the ground. If you absolutely need to use this move you can disable this option and it'll work again. Of course this will then break lock-on for the other player actors.
 
-Since this is the only issue I'm aware of, `Update Lock-Ons` remains enabled by default.
+Since this is the only issue I'm aware of, **Update Lock-Ons** remains enabled by default.
 
 **Force Sync Hit & Magic Points**
 
@@ -247,9 +247,7 @@ Hit and magic points can sometimes go out of sync due to too many interactions, 
 
 **Reset Permissions**
 
-Sometimes an actor can freeze, for example during a character switch.
-
-If enabled, you can press the taunt button to reset the actor's permissions.
+Sometimes an actor can freeze, for example during a character switch. If enabled, you can press the taunt button to reset the actor's permissions.
 
 **Enable Boss Fixes**
 
@@ -448,6 +446,45 @@ Right: Devil
 
 
 
+## Overlays
+
+![dmc3_overlay](https://user-images.githubusercontent.com/38213025/143480540-0a4cfcc6-b27e-4aec-8eb0-7d8ec0dbdb3d.png)
+
+![dmc3_mission_overlay](https://user-images.githubusercontent.com/38213025/143480539-023e4183-0c06-47ea-9e42-fe6fe344402d.png)
+
+![dmc3_overlay_settings](https://user-images.githubusercontent.com/38213025/143480711-403d11d2-72fb-407a-a2f3-c8982fdd4ca9.png)
+
+
+
+
+
+
+
+## Repair
+
+![dmc3_repair](https://user-images.githubusercontent.com/38213025/143480162-c7cc2fde-174b-4a14-b418-dd9e4c5d2a0e.png)
+
+
+## Speed
+
+
+![dmc3_speed](https://user-images.githubusercontent.com/38213025/143480164-0a3c20d1-473c-4520-96bb-b197c8a27368.png)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## System
 
 ![dmc3_system](https://user-images.githubusercontent.com/38213025/143476448-abb908d8-3d42-490c-820c-1f671c15aab5.png)
@@ -580,27 +617,73 @@ Handle red Boss Vergil textures.
 
 ## Actor
 
-Actor extension. Required for multiplayer and more.
+
+![dmc4_actor](https://user-images.githubusercontent.com/38213025/143478469-02674fe0-dcaf-4c8b-9709-21834dbdeec8.png)
+
+
+
+
 
 
 ## Arcade
 
+![dmc4_arcade](https://user-images.githubusercontent.com/38213025/143478582-dd8e626c-1fa5-4002-9b84-100443c1e794.png)
+
+
+
+
+
+
 ## Bars
+
+
+
+![dmc4_bars](https://user-images.githubusercontent.com/38213025/143478823-4b1e4d14-cc62-4743-a40e-9659bb29f9a8.png)
+
+
+![dmc4_bars_settings](https://user-images.githubusercontent.com/38213025/143478820-7a059d13-c4c7-4649-bfd1-8f63b5a193b7.png)
+
+
 
 ## Camera
 
+![dmc4_camera](https://user-images.githubusercontent.com/38213025/143478966-7326a533-4291-44c7-95b8-95b72f512989.png)
 
-**Disable Center Camera**
+
+
 
 
 ## Key Bindings
 
+![dmc4_key_bindings](https://user-images.githubusercontent.com/38213025/143479043-16350ed0-0e04-461e-b481-b54b5178aa04.png)
+
+
+
+
+
 ## Overlays
+
+![dmc4_overlay](https://user-images.githubusercontent.com/38213025/143479231-512d4f62-8d52-4d82-a698-9ead3eaa40af.png)
+
+![dmc4_overlay_settings](https://user-images.githubusercontent.com/38213025/143479229-897e2890-6aa6-43e5-9d2a-b8af929bb25e.png)
+
+
+
+
 
 ## Speed
 
 
+![dmc4_speed](https://user-images.githubusercontent.com/38213025/143479371-5d61627a-5a1c-4e0f-99e6-0ea598dc35a1.png)
+
+
+
+
+
 ## System
+
+![dmc4_system](https://user-images.githubusercontent.com/38213025/143479466-95622628-54d9-4647-a678-40c4cf5b871b.png)
+
 
 ### Input
 
@@ -608,10 +691,14 @@ Actor extension. Required for multiplayer and more.
 
 Only works during startup.
 
+
+
 ## Teleporter
+
+
+![dmc4_teleporter](https://user-images.githubusercontent.com/38213025/143479565-ad43eaca-8c21-4511-aaad-f3caee082e35.png)
+
 
 ## Training
 
-
-
-
+![dmc4_training](https://user-images.githubusercontent.com/38213025/143479662-201305f1-e6aa-4c3f-9327-c1ebbe4d87d8.png)

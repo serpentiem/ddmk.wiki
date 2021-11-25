@@ -98,9 +98,9 @@ Display various information. You can also move the overlay with the mouse.
 
 ## Teleporter
 
-Can be used while in-game.
-
 ![dmc1_teleporter](https://user-images.githubusercontent.com/38213025/143443947-13d52895-cb83-4832-93b0-3598cf0f1512.png)
+
+Can be used while in-game.
 
 
 
@@ -356,7 +356,7 @@ You can also enter a custom filename and play that.
 
 ![dmc3_mobility](https://user-images.githubusercontent.com/38213025/143474410-62331591-d95a-43ae-94b4-727943aaf711.png)
 
-Left : Human
+Left: Human
 
 Right: Devil
 
@@ -420,6 +420,8 @@ Do not look at enemy data when updating the global indices. Most, if not all ene
 
 ![dmc3_teleporter](https://user-images.githubusercontent.com/38213025/143476905-4541e90b-4f6e-4ec4-95f1-2f11597994c0.png)
 
+Can be used while in-game.
+
 
 
 ## Textures
@@ -473,8 +475,6 @@ Press Lock-On + Left + Melee Attack.
 **Chrono Swords**
 
 Summoned Swords stay in the air while Quicksilver is active.
-
-https://user-images.githubusercontent.com/38213025/143497378-bc5bc788-571e-47c7-b90a-642f06bf8f68.mp4
 
 **Dergil**
 
@@ -547,6 +547,8 @@ Only works during startup.
 ## Teleporter
 
 ![dmc4_teleporter](https://user-images.githubusercontent.com/38213025/143479565-ad43eaca-8c21-4511-aaad-f3caee082e35.png)
+
+Can be used while in-game.
 
 
 

@@ -1,6 +1,3 @@
-\_\_UNDER_CONSTRUCTION\_\_
-
-
 # Devil May Cry
 
 
@@ -77,7 +74,7 @@ Allows you to charge ranged weapons while being active.
 
 ## Mission Select
 
-Select mission and mode.
+![dmc1_mission_select](https://user-images.githubusercontent.com/38213025/143481386-62265632-15fe-4903-aa53-ef7c57da3b06.png)
 
 Keep in mind that, unlike later entries in the series, your progress is not automatically adjusted for the selected mission. So depending on your overall progress the game may behave unexpectedly. Some areas may not be accessible, earlier items may still be available later in the game, etc.
 
@@ -95,29 +92,7 @@ Display various information. You can also move the overlay with the mouse.
 
 ## System
 
-### Event
-
-**Skip Intro**
-
-**Disable Pause Restrictions**
-
-Pause at any time.
-
-### Graphics
-
-**Frame Rate**
-
-**V-Sync**
-
-### Input
-
-**Hide Mouse Cursor**
-
-### Window
-
-**Position**
-
-**Force Focus**
+![dmc1_system](https://user-images.githubusercontent.com/38213025/143481686-de6ca2b0-5951-400c-b7be-46fc5b5e4594.png)
 
 
 
@@ -131,11 +106,7 @@ Can be used while in-game.
 
 ### Training
 
-**Infinite Hit Points**
-
-**Infinite Magic Points**
-
-**Disable Timer**
+![dmc1_training](https://user-images.githubusercontent.com/38213025/143481988-85fcc24a-f9dc-493a-8227-b5ee3dff8cf5.png)
 
 
 
@@ -159,23 +130,13 @@ Can be used while in-game.
 
 ## System
 
-### Graphics
-
-**Frame Rate**
-
-**V-Sync**
+![dmc2_system](https://user-images.githubusercontent.com/38213025/143481836-218d3667-1e84-4885-8ebc-ef22a61d381d.png)
 
 ### Input
 
 **Hide Mouse Cursor**
 
 Only works during startup.
-
-### Window
-
-**Position**
-
-**Force Focus**
 
 
 
@@ -263,6 +224,8 @@ Required for PVP.
 
 ![dmc3_arcade](https://user-images.githubusercontent.com/38213025/143472151-1d2202e6-ca40-4a8e-a07c-f8ccbe112628.png)
 
+
+
 ## Bars
 
 ![dmc3_bars](https://user-images.githubusercontent.com/38213025/143472714-66ef2ce1-e2dd-4cae-a744-9dacfe3dfac5.png)
@@ -277,11 +240,9 @@ Required for PVP.
 
 
 
-
 ## Camera
 
 ![dmc3_camera](https://user-images.githubusercontent.com/38213025/143473164-a8009bcf-d115-4a6e-a202-38c73f7f65e0.png)
-
 
 
 
@@ -293,8 +254,6 @@ You can also set the minimum required style rank from which enemy actors start r
 
 
 
-
-
 ## Dante
 
 ### Air Hike
@@ -302,7 +261,6 @@ You can also set the minimum required style rank from which enemy actors start r
 **Core Ability**
 
 Make Air Hike available for all melee weapons.
-
 
 ### Royalguard
 
@@ -322,21 +280,7 @@ Press Lock-On + Left + Melee Attack.
 
 While in Swordmaster, hold Style Action and press Melee Attack twice.
 
-
-
 ![dmc3_dante_rebellion](https://user-images.githubusercontent.com/38213025/143473689-24b5d582-2a65-4e79-937e-59495fefd5a4.png)
-
-
-
-
-
-
-
-
-
-
-
-
 
 ### Cerberus
 
@@ -347,8 +291,6 @@ While in Swordmaster, hold Style Action and press Melee Attack twice.
 **Enable New Vortex**
 
 While in devil form, press any direction + Melee Attack.
-
-
 
 ### Ebony & Ivory
 
@@ -365,15 +307,10 @@ Make Twosome Time fire 2 additional shots.
 **Instant Full Charge**
 
 
+
 ## Enemy
 
-
-
-
 ![dmc3_enemy](https://user-images.githubusercontent.com/38213025/143473365-373ad2c1-1372-48a8-8e04-2c7dff8f2bac.png)
-
-
-
 
 Create enemies on demand.
 
@@ -386,14 +323,14 @@ Create all enemies directly after a room has been loaded.
 Select Lady and set variant to 1. Now instead of fighting against you she will fight alongside you! But she still counts as an enemy. Which is why this button is required to progress through enemy waves.
 
 
+
 ## Jukebox
+
+![dmc3_jukebox](https://user-images.githubusercontent.com/38213025/143482447-0e10c121-86a5-4aa4-b4a8-905ed7c05ac0.png)
 
 Play tracks on demand.
 
 You can also enter a custom filename and play that.
-
-
-
 
 
 
@@ -403,30 +340,18 @@ You can also enter a custom filename and play that.
 
 
 
-
 ## Lady
-
 
 ![dmc3_lady](https://user-images.githubusercontent.com/38213025/143474239-e4fc8c4d-9dfc-4f31-abb3-6fe9e29f0bda.png)
 
 
 
-
 ## Mobility
-
-
-
-
-
 
 ![dmc3_mobility](https://user-images.githubusercontent.com/38213025/143474410-62331591-d95a-43ae-94b4-727943aaf711.png)
 
-
 Left : Human
 Right: Devil
-
-
-
 
 
 
@@ -444,8 +369,6 @@ Right: Devil
 
 
 
-
-
 ## Overlays
 
 ![dmc3_overlay](https://user-images.githubusercontent.com/38213025/143480540-0a4cfcc6-b27e-4aec-8eb0-7d8ec0dbdb3d.png)
@@ -456,32 +379,15 @@ Right: Devil
 
 
 
-
-
-
-
 ## Repair
 
 ![dmc3_repair](https://user-images.githubusercontent.com/38213025/143480162-c7cc2fde-174b-4a14-b418-dd9e4c5d2a0e.png)
 
 
+
 ## Speed
 
-
 ![dmc3_speed](https://user-images.githubusercontent.com/38213025/143480164-0a3c20d1-473c-4520-96bb-b197c8a27368.png)
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -509,19 +415,15 @@ Do not look at enemy data when updating the global indices. Most, if not all ene
 
 
 
-
 ## Textures
 
 ![dmc3_textures](https://user-images.githubusercontent.com/38213025/143475728-416b266b-e0ca-44dc-a842-e848ee363d89.png)
 
 
+
 ## Training
 
 ![dmc3_training](https://user-images.githubusercontent.com/38213025/143477023-b6504494-145f-465c-9add-c79f2ed90630.png)
-
-
-
-
 
 
 
@@ -533,26 +435,15 @@ Do not look at enemy data when updating the global indices. Most, if not all ene
 
 Press Lock-On + Left + Melee Attack.
 
-
-
-
-
-
-
 ![dmc3_vergil_yamato](https://user-images.githubusercontent.com/38213025/143477267-81182503-0114-49be-a65a-dc0dc76f27ed.png)
-
 
 ### Beowulf
 
 **Enable Air Rising Sun**
 
-
 ![dmc3_vergil_beowulf](https://user-images.githubusercontent.com/38213025/143477268-ff16ed59-0a5e-4f20-827c-9905259d3ddb.png)
 
-
-
 **Enable Air Lunar Phase**
-
 
 ### Yamato & Force Edge
 
@@ -568,13 +459,9 @@ Press Lock-On + Right + Melee Attack.
 
 Press Lock-On + Left + Melee Attack.
 
-
 ![dmc3_vergil_yamato_force_edge](https://user-images.githubusercontent.com/38213025/143477264-b5dcb3f2-440a-489d-ad09-a835f0675b72.png)
 
-
-
 ### Summoned Swords
-
 
 **Chrono Swords**
 
@@ -586,42 +473,13 @@ Handle red Boss Vergil textures.
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # Devil May Cry 4
-
 
 
 
 ## Actor
 
-
 ![dmc4_actor](https://user-images.githubusercontent.com/38213025/143478469-02674fe0-dcaf-4c8b-9709-21834dbdeec8.png)
-
-
-
 
 
 
@@ -631,15 +489,9 @@ Handle red Boss Vergil textures.
 
 
 
-
-
-
 ## Bars
 
-
-
 ![dmc4_bars](https://user-images.githubusercontent.com/38213025/143478823-4b1e4d14-cc62-4743-a40e-9659bb29f9a8.png)
-
 
 ![dmc4_bars_settings](https://user-images.githubusercontent.com/38213025/143478820-7a059d13-c4c7-4649-bfd1-8f63b5a193b7.png)
 
@@ -651,13 +503,9 @@ Handle red Boss Vergil textures.
 
 
 
-
-
 ## Key Bindings
 
 ![dmc4_key_bindings](https://user-images.githubusercontent.com/38213025/143479043-16350ed0-0e04-461e-b481-b54b5178aa04.png)
-
-
 
 
 
@@ -669,21 +517,15 @@ Handle red Boss Vergil textures.
 
 
 
-
-
 ## Speed
 
-
 ![dmc4_speed](https://user-images.githubusercontent.com/38213025/143479371-5d61627a-5a1c-4e0f-99e6-0ea598dc35a1.png)
-
-
 
 
 
 ## System
 
 ![dmc4_system](https://user-images.githubusercontent.com/38213025/143479466-95622628-54d9-4647-a678-40c4cf5b871b.png)
-
 
 ### Input
 
@@ -695,8 +537,8 @@ Only works during startup.
 
 ## Teleporter
 
-
 ![dmc4_teleporter](https://user-images.githubusercontent.com/38213025/143479565-ad43eaca-8c21-4511-aaad-f3caee082e35.png)
+
 
 
 ## Training
